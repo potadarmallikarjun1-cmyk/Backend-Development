@@ -1,0 +1,107 @@
+/* Container */
+.Container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+form input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+form button {
+  padding: 10px 15px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #4338ca;
+}
+
+/* List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Task Card */
+li {
+  background: #f9fafb;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: 0.2s;
+}
+
+li:hover {
+  background: #f1f5f9;
+}
+
+/* Task Row */
+.task-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Task Text */
+.task-text {
+  margin-left: 10px;
+  font-weight: 500;
+}
+
+/* Buttons */
+button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:nth-child(1) {
+  background: #10b981;
+  color: white;
+}
+
+button:nth-child(2) {
+  background: #ef4444;
+  color: white;
+}
+
+/* Time text */
+.time {
+  font-size: 12px;
+  color: gray;
+  margin-left: 25px;
+}
